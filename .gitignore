@@ -1,0 +1,21 @@
+# Arquivos fechados do jogo Roblox e assets 3D fonte
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.blend
+*.blend1
+*.fbx
+*.glb
+*.gltf
+*.obj
+
+# Segredos, logs e temporarios
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
